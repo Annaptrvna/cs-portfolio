@@ -1,143 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Computer Science Portfolio</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.7;
-            margin: 0;
-            background-color: #eef3f7;
-            color: #263445;
-        }
-
-        header {
-            background-color: #14263d;
-            color: white;
-            text-align: center;
-            padding: 65px 20px;
-            border-bottom: 5px solid #20a6a6;
-        }
-
-        header h1 {
-            font-size: 36px;
-            margin-bottom: 10px;
-        }
-
-        header p {
-            color: #c5d5e5;
-            font-size: 18px;
-        }
-
-        main {
-            max-width: 900px;
-            margin: 40px auto;
-            padding: 20px;
-        }
-
-        section {
-            background-color: white;
-            padding: 25px 30px;
-            margin-bottom: 25px;
-            border-radius: 10px;
-            box-shadow: 0 3px 12px rgba(20, 38, 61, 0.08);
-        }
-
-        h2 {
-            color: #14263d;
-            border-bottom: 2px solid #20a6a6;
-            padding-bottom: 8px;
-        }
-
-        h3 {
-            color: #208b91;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        a {
-            color: #168b91;
-            font-weight: bold;
-            text-decoration: none;
-        }
-
-        a:hover {
-            color: #14263d;
-            text-decoration: underline;
-        }
-
-        footer {
-            background-color: #14263d;
-            color: #c5d5e5;
-            text-align: center;
-            padding: 20px;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Science ePortfolio | SNHU</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.7; margin: 0; background: #eef3f7; color: #263445; }
+    header { background: #14263d; color: white; text-align: center; padding: 55px 20px; border-bottom: 5px solid #20a6a6; }
+    header h1 { font-size: 34px; margin: 0 0 8px; }
+    header p { color: #c5d5e5; margin: 0; }
+    nav { background: #fff; padding: 14px 20px; text-align: center; position: sticky; top: 0; box-shadow: 0 2px 8px rgba(20,38,61,.08); }
+    nav a { margin: 0 10px; white-space: nowrap; }
+    main { max-width: 950px; margin: 32px auto; padding: 0 18px; }
+    section { background: white; padding: 24px 28px; margin-bottom: 22px; border-radius: 10px; box-shadow: 0 3px 12px rgba(20,38,61,.08); }
+    h2 { color: #14263d; border-bottom: 2px solid #20a6a6; padding-bottom: 8px; }
+    h3 { color: #208b91; margin-bottom: 6px; }
+    a { color: #168b91; font-weight: bold; text-decoration: none; }
+    a:hover { color: #14263d; text-decoration: underline; }
+    li { margin-bottom: 7px; }
+    .note { color: #586777; font-size: .95rem; }
+    footer { background: #14263d; color: #c5d5e5; text-align: center; padding: 18px; }
+    @media (max-width: 650px) { nav a { display: inline-block; margin: 5px 8px; } header h1 { font-size: 28px; } section { padding: 20px; } }
+  </style>
 </head>
-
 <body>
-
 <header>
-    <h1>My Computer Science Portfolio</h1>
-    <p>Southern New Hampshire University</p>
+  <h1>Computer Science ePortfolio</h1>
+  <p>Southern New Hampshire University | CS 499 Capstone</p>
 </header>
-
+<nav>
+  <a href="#self-assessment">Self-Assessment</a>
+  <a href="#code-review">Code Review</a>
+  <a href="#project">Animal Shelter Dashboard</a>
+  <a href="#skills">Skills</a>
+</nav>
 <main>
+  <section id="self-assessment">
+    <h2>Professional Self-Assessment</h2>
+    <p>This self-assessment introduces my computer science background, professional experience, strengths, and goals. It explains how my coursework and capstone work demonstrate my skills in collaboration, communication, software engineering, algorithms, databases, and security.</p>
+    <p><a href="self-assessment/CS499_Professional_Self_Assessment.docx">Read my Professional Self-Assessment</a></p>
+  </section>
 
-    <section>
-        <h2>About Me</h2>
-        <p>
-            I am a Computer Science student at Southern New Hampshire University.
-            I also have experience in software testing and quality assurance.
-            Through my studies, I have learned programming, databases,
-            problem-solving, and software development.
-        </p>
-    </section>
+  <section id="code-review">
+    <h2>Code Review</h2>
+    <p>The code review video presents my original project, explains the areas I identified for improvement, and discusses the enhancements made for the CS 499 capstone.</p>
+    <p class="note">The video link will be added here once it is available.</p>
+  </section>
 
-    <section>
-        <h2>My Skills</h2>
-        <ul>
-            <li>Python and Java</li>
-            <li>SQL and MongoDB</li>
-            <li>Software testing</li>
-            <li>Algorithms and data structures</li>
-            <li>Software development</li>
-        </ul>
-    </section>
+  <section id="project">
+    <h2>Capstone Project: Animal Shelter Dashboard</h2>
+    <p>The Animal Shelter Dashboard was originally developed for CS 340. It uses Python, MongoDB, and Dash to display and manage animal shelter records. I used this project for my capstone because it allowed me to improve an existing application in several areas.</p>
+    <h3>Original Artifact</h3>
+    <p>The original CS 340 version is included for comparison with the enhanced versions.</p>
+    <p><a href="animal-shelter-dashboard/original/code_files/ProjectTwoDashboard.ipynb">Original Dashboard Notebook</a> | <a href="animal-shelter-dashboard/original/code_files/CRUD_Python_Module.py">Original CRUD Module</a></p>
 
-    <section>
-        <h2>My Project</h2>
-        <h3>Animal Shelter Dashboard</h3>
-        <p>
-            I created an interactive dashboard for an animal shelter.
-            It uses Python, MongoDB, and Dash to display animal records.
-            Users can search and filter the data.
-        </p>
-        <p>
-            <a href="https://github.com/Annaptrvna/CS-340-Grazioso-Salvare-Dashboard">
-                View Project on GitHub
-            </a>
-        </p>
-    </section>
+    <h3>Software Design and Engineering</h3>
+    <p>I improved the dashboard's record-management features by adding functionality to create, search, edit, and delete records. I also added input validation and clearer success and error messages.</p>
+    <p><a href="animal-shelter-dashboard/software-design/code_files/ProjectTwoDashboard.ipynb">Enhanced Dashboard Notebook</a> | <a href="animal-shelter-dashboard/software-design/code_files/CRUD_Python_Module.py">Enhanced CRUD Module</a> | <a href="animal-shelter-dashboard/narratives/CS499_Milestone_Two_Narrative.docx">Milestone Two Narrative</a></p>
 
-    <section>
-        <h2>My Career Goals</h2>
-        <p>
-            I want to continue learning and improving my skills in
-            software development, programming, and automated testing.
-        </p>
-    </section>
+    <h3>Algorithms and Data Structures</h3>
+    <p>I added server-side pagination so the dashboard retrieves only the records needed for the current page. This reduces the amount of data loaded at one time. I also tested pagination and filtering to check that records were not skipped or duplicated.</p>
+    <p><a href="animal-shelter-dashboard/algorithms-data-structures/code_files/ProjectTwoDashboard.ipynb">Enhanced Dashboard Notebook</a> | <a href="animal-shelter-dashboard/algorithms-data-structures/code_files/CRUD_Python_Module.py">CRUD Module with Pagination</a> | <a href="animal-shelter-dashboard/narratives/CS499_Milestone_Three_Narrative.docx">Milestone Three Narrative</a></p>
 
+    <h3>Databases</h3>
+    <p>I created a compound MongoDB index to support the dashboard's filtering and sorting operations. I used query execution statistics to compare performance before and after adding the index and documented the results.</p>
+    <p><a href="animal-shelter-dashboard/databases/code_files/database_index_setup.js">Index Setup Script</a> | <a href="animal-shelter-dashboard/databases/code_files/database_testing_results.md">Database Testing Results</a> | <a href="animal-shelter-dashboard/narratives/CS499_Milestone_Four_Narrative.docx">Milestone Four Narrative</a></p>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <ul>
+      <li>Programming with Python, Java, and C++</li>
+      <li>Databases with MongoDB and SQL</li>
+      <li>Algorithms and data structures</li>
+      <li>Software design, testing, and debugging</li>
+      <li>Web application development and security practices</li>
+    </ul>
+    <h2>Career Goals</h2>
+    <p>My goal is to continue developing my skills in software engineering, backend development, databases, and quality assurance. I plan to use the technical and problem-solving skills gained through my coursework and professional experience in my future career.</p>
+  </section>
 </main>
-
-<footer>
-    <p>My Computer Science Portfolio | SNHU</p>
-</footer>
-
+<footer><p>Computer Science ePortfolio | SNHU CS 499</p></footer>
 </body>
 </html>
