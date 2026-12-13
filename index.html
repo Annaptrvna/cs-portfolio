@@ -1,123 +1,448 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Computer Science ePortfolio | SNHU</title>
-  <style>
-    body { font-family: Arial, sans-serif; line-height: 1.7; margin: 0; background: #eef3f7; color: #263445; }
-    header { background: #14263d; color: white; text-align: center; padding: 55px 20px; border-bottom: 5px solid #20a6a6; }
-    header h1 { font-size: 34px; margin: 0 0 8px; }
-    header p { color: #c5d5e5; margin: 0; }
-    nav { background: #fff; padding: 14px 20px; text-align: center; position: sticky; top: 0; box-shadow: 0 2px 8px rgba(20,38,61,.08); z-index: 10; }
-    nav a { margin: 0 10px; white-space: nowrap; }
-    main { max-width: 950px; margin: 32px auto; padding: 0 18px; }
-    section { background: white; padding: 24px 28px; margin-bottom: 22px; border-radius: 10px; box-shadow: 0 3px 12px rgba(20,38,61,.08); }
-    h2 { color: #14263d; border-bottom: 2px solid #20a6a6; padding-bottom: 8px; }
-    h3 { color: #208b91; margin-bottom: 6px; }
-    a { color: #168b91; font-weight: bold; text-decoration: none; }
-    a:hover { color: #14263d; text-decoration: underline; }
-    li { margin-bottom: 7px; }
-    .note { color: #586777; font-size: .95rem; }
-    footer { background: #14263d; color: #c5d5e5; text-align: center; padding: 18px; }
-    @media (max-width: 650px) { nav a { display: inline-block; margin: 5px 8px; } header h1 { font-size: 28px; } section { padding: 20px; } }
-  </style>
-</head>
-<body>
-<header>
-  <h1>Computer Science ePortfolio</h1>
-  <p>Southern New Hampshire University | CS 499 Capstone</p>
-</header>
-<nav>
-  <a href="#self-assessment">Self-Assessment</a>
-  <a href="#code-review">Code Review</a>
-  <a href="#project">Animal Shelter Dashboard</a>
-  <a href="#skills">Skills</a>
-</nav>
-<main>
-  <section id="self-assessment">
-    <h2>Professional Self-Assessment</h2>
-    <p>During my Computer Science program at Southern New Hampshire University, I gained knowledge and practical experience in programming, software development, databases, algorithms, and security. My studies also helped me understand which direction I want to take in my career. My goal is to move from software quality assurance into software development. I am especially interested in becoming a software developer and learning more about cloud technologies.</p>
-    <p>Before and during my studies, I worked in software quality assurance and automation. This experience helped me understand how software is developed, tested, and maintained. I learned how to find problems, investigate their causes, and think about the quality of an application from the user's point of view. Over time, I became more interested in how applications are built and wanted to gain the programming skills needed to develop them myself.</p>
-    <p>My professional experience and education complement each other. My QA background has taught me to pay attention to details and think about possible problems, while my Computer Science courses have helped me develop the technical skills needed to build software.</p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Computer Science ePortfolio | SNHU</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.7;
+        margin: 0;
+        background: #eef3f7;
+        color: #263445;
+      }
+      header {
+        background: #14263d;
+        color: white;
+        text-align: center;
+        padding: 55px 20px;
+        border-bottom: 5px solid #20a6a6;
+      }
+      header h1 {
+        font-size: 34px;
+        margin: 0 0 8px;
+      }
+      header p {
+        color: #c5d5e5;
+        margin: 0;
+      }
+      nav {
+        background: #fff;
+        padding: 14px 20px;
+        text-align: center;
+        position: sticky;
+        top: 0;
+        box-shadow: 0 2px 8px rgba(20, 38, 61, 0.08);
+        z-index: 10;
+      }
+      nav a {
+        margin: 0 10px;
+        white-space: nowrap;
+      }
+      main {
+        max-width: 950px;
+        margin: 32px auto;
+        padding: 0 18px;
+      }
+      section {
+        background: white;
+        padding: 24px 28px;
+        margin-bottom: 22px;
+        border-radius: 10px;
+        box-shadow: 0 3px 12px rgba(20, 38, 61, 0.08);
+      }
+      h2 {
+        color: #14263d;
+        border-bottom: 2px solid #20a6a6;
+        padding-bottom: 8px;
+      }
+      h3 {
+        color: #208b91;
+        margin-bottom: 6px;
+      }
+      a {
+        color: #168b91;
+        font-weight: bold;
+        text-decoration: none;
+      }
+      a:hover {
+        color: #14263d;
+        text-decoration: underline;
+      }
+      li {
+        margin-bottom: 7px;
+      }
+      .note {
+        color: #586777;
+        font-size: 0.95rem;
+      }
+      footer {
+        background: #14263d;
+        color: #c5d5e5;
+        text-align: center;
+        padding: 18px;
+      }
+      @media (max-width: 650px) {
+        nav a {
+          display: inline-block;
+          margin: 5px 8px;
+        }
+        header h1 {
+          font-size: 28px;
+        }
+        section {
+          padding: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Computer Science ePortfolio</h1>
+      <p>Southern New Hampshire University | CS 499 Capstone</p>
+    </header>
+    <nav>
+      <a href="#self-assessment">Self-Assessment</a>
+      <a href="#code-review">Code Review</a>
+      <a href="#project">Animal Shelter Dashboard</a>
+      <a href="#skills">Skills</a>
+    </nav>
+    <main>
+      <section id="self-assessment">
+        <h2>Professional Self-Assessment</h2>
+        <p>
+          During my Computer Science program at Southern New Hampshire
+          University, I gained knowledge and practical experience in
+          programming, software development, databases, algorithms, and
+          security. My studies also helped me understand which direction I want
+          to take in my career. My goal is to move from software quality
+          assurance into software development. I am especially interested in
+          becoming a software developer and learning more about cloud
+          technologies.
+        </p>
+        <p>
+          Before and during my studies, I worked in software quality assurance
+          and automation. This experience helped me understand how software is
+          developed, tested, and maintained. I learned how to find problems,
+          investigate their causes, and think about the quality of an
+          application from the user's point of view. Over time, I became more
+          interested in how applications are built and wanted to gain the
+          programming skills needed to develop them myself.
+        </p>
+        <p>
+          My professional experience and education complement each other. My QA
+          background has taught me to pay attention to details and think about
+          possible problems, while my Computer Science courses have helped me
+          develop the technical skills needed to build software.
+        </p>
 
-    <h3>Collaboration and Communication</h3>
-    <p>Working in software quality assurance taught me that software development requires communication and cooperation between different people. In my QA role, I worked directly with developers to investigate bugs, discuss technical problems, and verify fixes. I also discussed test results, participated in code reviews, and provided feedback to help improve the quality of the software.</p>
-    <p>I worked with product managers and business analysts to clarify requirements and make sure the expected behavior of a feature was clear. I also helped evaluate whether features were ready for release by reviewing test results, reporting issues, and communicating any remaining risks. These experiences taught me how important it is to share information clearly, listen to different perspectives, and work toward a common goal.</p>
-    <p>My coursework also helped me improve my technical communication. Through programming assignments, project documentation, and the CS 499 code review, I practiced explaining how applications work and why certain changes are needed. Writing the narratives for this portfolio also helped me explain my work, describe challenges, and present testing results.</p>
+        <h3>Collaboration and Communication</h3>
+        <p>
+          Working in software quality assurance taught me that software
+          development requires communication and cooperation between different
+          people. In my QA role, I worked directly with developers to
+          investigate bugs, discuss technical problems, and verify fixes. I also
+          discussed test results, participated in code reviews, and provided
+          feedback to help improve the quality of the software.
+        </p>
+        <p>
+          I worked with product managers and business analysts to clarify
+          requirements and make sure the expected behavior of a feature was
+          clear. I also helped evaluate whether features were ready for release
+          by reviewing test results, reporting issues, and communicating any
+          remaining risks. These experiences taught me how important it is to
+          share information clearly, listen to different perspectives, and work
+          toward a common goal.
+        </p>
+        <p>
+          My coursework also helped me improve my technical communication.
+          Through programming assignments, project documentation, and the CS 499
+          code review, I practiced explaining how applications work and why
+          certain changes are needed. Writing the narratives for this portfolio
+          also helped me explain my work, describe challenges, and present
+          testing results.
+        </p>
 
-    <h3>Data Structures and Algorithms</h3>
-    <p>My Computer Science courses helped me understand how algorithms and data structures affect the performance of software. I learned that it is important not only to make a program work but also to choose an efficient way to solve a problem.</p>
-    <p>In one C++ assignment, I implemented and compared selection sort and quicksort. This helped me understand that different algorithms can solve the same problem but have different performance.</p>
-    <p>I also completed a project using Python and PyTorch in which I trained a Deep Q-Network agent to play the CartPole game. I learned how to train a model, evaluate its performance, and use the results to understand how well it was working.</p>
-    <p>These projects helped me become more confident in choosing and evaluating different approaches to programming problems.</p>
+        <h3>Data Structures and Algorithms</h3>
+        <p>
+          My Computer Science courses helped me understand how algorithms and
+          data structures affect the performance of software. I learned that it
+          is important not only to make a program work but also to choose an
+          efficient way to solve a problem.
+        </p>
+        <p>
+          In one C++ assignment, I implemented and compared selection sort and
+          quicksort. This helped me understand that different algorithms can
+          solve the same problem but have different performance.
+        </p>
+        <p>
+          I also completed a project using Python and PyTorch in which I trained
+          a Deep Q-Network agent to play the CartPole game. I learned how to
+          train a model, evaluate its performance, and use the results to
+          understand how well it was working.
+        </p>
+        <p>
+          These projects helped me become more confident in choosing and
+          evaluating different approaches to programming problems.
+        </p>
 
-    <h3>Software Engineering and Databases</h3>
-    <p>During the program, I worked with several programming languages and technologies, including Python, C++, Java, JavaScript, Angular, and MongoDB. These courses helped me understand how applications are structured and how different parts of a system work together.</p>
-    <p>In CS 340, I developed an Animal Shelter Dashboard using Python, MongoDB, and Dash. The application allows users to work with animal shelter records through a dashboard. This project helped me understand how to connect an application to a database, retrieve information, and display it to users.</p>
-    <p>I also gained experience with full-stack development through my work with Angular, Express, and MongoDB. This helped me understand how the user interface communicates with the server and how the server works with the database.</p>
-    <p>These projects increased my interest in software development because I enjoyed working on the programming and database parts of an application, not only testing the final result.</p>
+        <h3>Software Engineering and Databases</h3>
+        <p>
+          During the program, I worked with several programming languages and
+          technologies, including Python, C++, Java, JavaScript, Angular, and
+          MongoDB. These courses helped me understand how applications are
+          structured and how different parts of a system work together.
+        </p>
+        <p>
+          In CS 340, I developed an Animal Shelter Dashboard using Python,
+          MongoDB, and Dash. The application allows users to work with animal
+          shelter records through a dashboard. This project helped me understand
+          how to connect an application to a database, retrieve information, and
+          display it to users.
+        </p>
+        <p>
+          I also gained experience with full-stack development through my work
+          with Angular, Express, and MongoDB. This helped me understand how the
+          user interface communicates with the server and how the server works
+          with the database.
+        </p>
+        <p>
+          These projects increased my interest in software development because I
+          enjoyed working on the programming and database parts of an
+          application, not only testing the final result.
+        </p>
 
-    <h3>Security</h3>
-    <p>My coursework also helped me understand why security needs to be considered when developing software. Applications can contain important information, so developers need to think about protecting data and preventing unauthorized or incorrect use.</p>
-    <p>In CS 320, I worked with SHA-256 checksums and SSL certificates. These assignments helped me understand data integrity and secure communication. I also learned about software dependencies and the importance of checking them for possible security problems.</p>
-    <p>In my Animal Shelter Dashboard project, I added input validation and improved error handling. These changes help prevent invalid information from being submitted and make the application more reliable. This work showed me that security and data quality should be considered throughout the development process.</p>
-    <p>I would like to continue learning about secure coding and cloud security as I develop my skills.</p>
+        <h3>Security</h3>
+        <p>
+          My coursework also helped me understand why security needs to be
+          considered when developing software. Applications can contain
+          important information, so developers need to think about protecting
+          data and preventing unauthorized or incorrect use.
+        </p>
+        <p>
+          In CS 320, I worked with SHA-256 checksums and SSL certificates. These
+          assignments helped me understand data integrity and secure
+          communication. I also learned about software dependencies and the
+          importance of checking them for possible security problems.
+        </p>
+        <p>
+          In my Animal Shelter Dashboard project, I added input validation and
+          improved error handling. These changes help prevent invalid
+          information from being submitted and make the application more
+          reliable. This work showed me that security and data quality should be
+          considered throughout the development process.
+        </p>
+        <p>
+          I would like to continue learning about secure coding and cloud
+          security as I develop my skills.
+        </p>
 
-    <h3>Professional Growth and Future Plans</h3>
-    <p>The Computer Science program helped me move from mainly working with software testing to understanding more of the development process. I gained experience writing code, working with databases, using algorithms, and building applications.</p>
-    <p>My QA experience is still an important part of my professional background. It taught me to look for problems, test different situations, and think about how software behaves in real use. I want to use this experience in a development role, where I can take part in designing and building applications.</p>
-    <p>My next goal is to continue improving my programming skills and gain more practical experience in software development. I am particularly interested in backend development and cloud technologies. I would like to learn more about how applications are deployed, maintained, and scaled in cloud environments.</p>
+        <h3>Professional Growth and Future Plans</h3>
+        <p>
+          The Computer Science program helped me move from mainly working with
+          software testing to understanding more of the development process. I
+          gained experience writing code, working with databases, using
+          algorithms, and building applications.
+        </p>
+        <p>
+          My QA experience is still an important part of my professional
+          background. It taught me to look for problems, test different
+          situations, and think about how software behaves in real use. I want
+          to use this experience in a development role, where I can take part in
+          designing and building applications.
+        </p>
+        <p>
+          My next goal is to continue improving my programming skills and gain
+          more practical experience in software development. I am particularly
+          interested in backend development and cloud technologies. I would like
+          to learn more about how applications are deployed, maintained, and
+          scaled in cloud environments.
+        </p>
 
-    <h3>Portfolio Overview</h3>
-    <p>The three enhancements in this portfolio are based on the Animal Shelter Dashboard from CS 340. I chose this project because it gave me the opportunity to improve the same application in three different areas of Computer Science.</p>
-    <p>The Software Design and Engineering enhancement focuses on improving the application's functionality, input validation, and error handling.</p>
-    <p>The Algorithms and Data Structures enhancement adds server-side pagination. Instead of retrieving all records at once, the application retrieves only the records needed for the current page.</p>
-    <p>The Database enhancement adds a compound index to improve query performance and make data retrieval more efficient.</p>
-    <p>Together, these enhancements show how software design, algorithms, and databases work together in an application. They also demonstrate what I learned during the Computer Science program and how I applied that knowledge to improve an existing project.</p>
-    <p>Overall, my studies and professional experience have given me a good foundation for moving into software development. I know that I still have more to learn, especially in programming and cloud technologies, but I feel more prepared to take the next step in my career.</p>
-    <p><a href="self-assessment/CS499_Professional_Self_Assessment.docx">Download the Professional Self-Assessment (.docx)</a></p>
-  </section>
+        <h3>Portfolio Overview</h3>
+        <p>
+          The three enhancements in this portfolio are based on the Animal
+          Shelter Dashboard from CS 340. I chose this project because it gave me
+          the opportunity to improve the same application in three different
+          areas of Computer Science.
+        </p>
+        <p>
+          The Software Design and Engineering enhancement focuses on improving
+          the application's functionality, input validation, and error handling.
+        </p>
+        <p>
+          The Algorithms and Data Structures enhancement adds server-side
+          pagination. Instead of retrieving all records at once, the application
+          retrieves only the records needed for the current page.
+        </p>
+        <p>
+          The Database enhancement adds a compound index to improve query
+          performance and make data retrieval more efficient.
+        </p>
+        <p>
+          Together, these enhancements show how software design, algorithms, and
+          databases work together in an application. They also demonstrate what
+          I learned during the Computer Science program and how I applied that
+          knowledge to improve an existing project.
+        </p>
+        <p>
+          Overall, my studies and professional experience have given me a good
+          foundation for moving into software development. I know that I still
+          have more to learn, especially in programming and cloud technologies,
+          but I feel more prepared to take the next step in my career.
+        </p>
+        <p>
+          <a href="self-assessment/CS499_Professional_Self_Assessment.docx"
+            >Download the Professional Self-Assessment (.docx)</a
+          >
+        </p>
+      </section>
 
-  <section id="code-review">
-    <h2>Code Review</h2>
-    <p>The code review video presents my original project, explains the areas I identified for improvement, and discusses the enhancements made for the CS 499 capstone.</p>
-    <p><a href="https://drive.google.com/file/d/1uUCOzRvdRFLH4MuF0_QHqujyLcYPK6qb/view?usp=sharing" target="_blank" rel="noopener">Watch my Code Review Video</a></p>
-  </section>
+      <section id="code-review">
+        <h2>Code Review</h2>
+        <p>
+          The code review video presents my original project, explains the areas
+          I identified for improvement, and discusses the enhancements made for
+          the CS 499 capstone.
+        </p>
+        <p>
+          <a
+            href="https://drive.google.com/file/d/1uUCOzRvdRFLH4MuF0_QHqujyLcYPK6qb/view?usp=sharing"
+            target="_blank"
+            rel="noopener"
+            >Watch my Code Review Video</a
+          >
+        </p>
+      </section>
 
-  <section id="project">
-    <h2>Capstone Project: Animal Shelter Dashboard</h2>
-    <p>The Animal Shelter Dashboard was originally developed for CS 340. It uses Python, MongoDB, and Dash to display and manage animal shelter records. I used this project for my capstone because it allowed me to improve an existing application in several areas.</p>
-    <h3>Original Artifact</h3>
-    <p>The original CS 340 version is included for comparison with the enhanced versions.</p>
-    <p><a href="animal-shelter-dashboard/original/code_files/ProjectTwoDashboard.ipynb">Original Dashboard Notebook</a> | <a href="https://github.com/Annaptrvna/cs-portfolio/blob/main/animal-shelter-dashboard/original/code_files/CRUD_Python_Module.py">Original CRUD Module</a></p>
+      <section id="project">
+        <h2>Capstone Project: Animal Shelter Dashboard</h2>
+        <p>
+          The Animal Shelter Dashboard was originally developed for CS 340. It
+          uses Python, MongoDB, and Dash to display and manage animal shelter
+          records. I used this project for my capstone because it allowed me to
+          improve an existing application in several areas.
+        </p>
+        <h3>Original Artifact</h3>
+        <p>
+          The original CS 340 version is included for comparison with the
+          enhanced versions.
+        </p>
+        <p>
+          <a
+            href="animal-shelter-dashboard/original/code_files/ProjectTwoDashboard.ipynb"
+            >Original Dashboard Notebook</a
+          >
+          |
+          <a
+            href="https://github.com/Annaptrvna/cs-portfolio/blob/main/animal-shelter-dashboard/original/code_files/CRUD_Python_Module.py"
+            >Original CRUD Module</a
+          >
+        </p>
 
-    <h3>Software Design and Engineering</h3>
-    <p>I improved the dashboard's record-management features by adding functionality to create, search, edit, and delete records. I also added input validation and clearer success and error messages.</p>
-    <p><a href="animal-shelter-dashboard/software-design/code_files/ProjectTwoDashboard.ipynb">Enhanced Dashboard Notebook</a> | <a href="https://github.com/Annaptrvna/cs-portfolio/blob/main/animal-shelter-dashboard/software-design/code_files/CRUD_Python_Module.py">Enhanced CRUD Module</a> | <a href="animal-shelter-dashboard/narratives/CS499_Milestone_Two_Narrative.pdf">Milestone Two Narrative</a></p>
+        <h3>Software Design and Engineering</h3>
+        <p>
+          I improved the dashboard's record-management features by adding
+          functionality to create, search, edit, and delete records. I also
+          added input validation and clearer success and error messages.
+        </p>
+        <p>
+          <a
+            href="animal-shelter-dashboard/software-design/code_files/ProjectTwoDashboard.ipynb"
+            >Enhanced Dashboard Notebook</a
+          >
+          |
+          <a
+            href="https://github.com/Annaptrvna/cs-portfolio/blob/main/animal-shelter-dashboard/software-design/code_files/CRUD_Python_Module.py"
+            >Enhanced CRUD Module</a
+          >
+          |
+          <a
+            href="animal-shelter-dashboard/narratives/CS499_Milestone_Two_Narrative.pdf"
+            >Milestone Two Narrative</a
+          >
+        </p>
 
-    <h3>Algorithms and Data Structures</h3>
-    <p>I added server-side pagination so the dashboard retrieves only the records needed for the current page. This reduces the amount of data loaded at one time. I also tested pagination and filtering to check that records were not skipped or duplicated.</p>
-    <p><a href="animal-shelter-dashboard/algorithms-data-structures/code_files/ProjectTwoDashboard.ipynb">Enhanced Dashboard Notebook</a> | <a href="https://github.com/Annaptrvna/cs-portfolio/blob/main/animal-shelter-dashboard/algorithms-data-structures/code_files/CRUD_Python_Module.py">CRUD Module with Pagination</a> | <a href="animal-shelter-dashboard/narratives/CS499_Milestone_Three_Narrative.pdf">Milestone Three Narrative</a></p>
+        <h3>Algorithms and Data Structures</h3>
+        <p>
+          I added server-side pagination so the dashboard retrieves only the
+          records needed for the current page. This reduces the amount of data
+          loaded at one time. I also tested pagination and filtering to check
+          that records were not skipped or duplicated.
+        </p>
+        <p>
+          <a
+            href="animal-shelter-dashboard/algorithms-data-structures/code_files/ProjectTwoDashboard.ipynb"
+            >Enhanced Dashboard Notebook</a
+          >
+          |
+          <a
+            href="https://github.com/Annaptrvna/cs-portfolio/blob/main/animal-shelter-dashboard/algorithms-data-structures/code_files/CRUD_Python_Module.py"
+            >CRUD Module with Pagination</a
+          >
+          |
+          <a
+            href="animal-shelter-dashboard/narratives/CS499_Milestone_Three_Narrative.pdf"
+            >Milestone Three Narrative</a
+          >
+        </p>
 
-    <h3>Databases</h3>
-    <p>I created a compound MongoDB index to support the dashboard's filtering and sorting operations. I used query execution statistics to compare performance before and after adding the index and documented the results.</p>
-    <p><a href="animal-shelter-dashboard/databases/code_files/ProjectTwoDashboard.ipynb">Database Enhancement Dashboard Notebook</a> | <a href="https://github.com/Annaptrvna/cs-portfolio/blob/main/https://github.com/Annaptrvna/cs-portfolio/blob/main/https://github.com/Annaptrvna/cs-portfolio/blob/main/https://github.com/Annaptrvna/cs-portfolio/blob/main/animal-shelter-dashboard/databases/code_files/CRUD_Python_Module.py">Database CRUD Module</a> | <a href="animal-shelter-dashboard/databases/code_files/database_index_setup.js">Index Setup Script</a> | <a href="animal-shelter-dashboard/databases/code_files/database_testing_results.md">Database Testing Results</a> | <a href="animal-shelter-dashboard/narratives/CS499_Milestone_Four_Narrative.pdf">Milestone Four Narrative</a></p>
-  </section>
+        <h3>Databases</h3>
+        <p>
+          I created a compound MongoDB index to support the dashboard's
+          filtering and sorting operations. I used query execution statistics to
+          compare performance before and after adding the index and documented
+          the results.
+        </p>
+        <p>
+          <a
+            href="animal-shelter-dashboard/databases/code_files/ProjectTwoDashboard.ipynb"
+            >Database Enhancement Dashboard Notebook</a
+          >
+          |
+          <a
+            href="https://github.com/Annaptrvna/cs-portfolio/blob/main/animal-shelter-dashboard/databases/code_files/CRUD_Python_Module.py"
+            target="_blank"
+            rel="noopener"
+            >Database CRUD Module</a
+          >
+          |
+          <a
+            href="animal-shelter-dashboard/databases/code_files/database_index_setup.js"
+            >Index Setup Script</a
+          >
+          |
+          <a
+            href="animal-shelter-dashboard/databases/code_files/database_testing_results.md"
+            >Database Testing Results</a
+          >
+          |
+          <a
+            href="animal-shelter-dashboard/narratives/CS499_Milestone_Four_Narrative.pdf"
+            >Milestone Four Narrative</a
+          >
+        </p>
+      </section>
 
-  <section id="skills">
-    <h2>Technical Skills</h2>
-    <ul>
-      <li>Programming with Python, Java, and C++</li>
-      <li>Databases with MongoDB and SQL</li>
-      <li>Algorithms and data structures</li>
-      <li>Software design, testing, and debugging</li>
-      <li>Web application development and security practices</li>
-    </ul>
-    <h2>Career Goals</h2>
-    <p>My goal is to continue developing my skills in software engineering, backend development, databases, and quality assurance. I plan to use the technical and problem-solving skills gained through my coursework and professional experience in my future career.</p>
-  </section>
-</main>
-<footer><p>Computer Science ePortfolio | SNHU CS 499</p></footer>
-</body>
+      <section id="skills">
+        <h2>Technical Skills</h2>
+        <ul>
+          <li>Programming with Python, Java, and C++</li>
+          <li>Databases with MongoDB and SQL</li>
+          <li>Algorithms and data structures</li>
+          <li>Software design, testing, and debugging</li>
+          <li>Web application development and security practices</li>
+        </ul>
+        <h2>Career Goals</h2>
+        <p>
+          My goal is to continue developing my skills in software engineering,
+          backend development, databases, and quality assurance. I plan to use
+          the technical and problem-solving skills gained through my coursework
+          and professional experience in my future career.
+        </p>
+      </section>
+    </main>
+    <footer><p>Computer Science ePortfolio | SNHU CS 499</p></footer>
+  </body>
 </html>
